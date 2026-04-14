@@ -13,7 +13,7 @@ local ArcaPay = {}
 -- CONFIG
 ArcaPay.Config = {
 	Token = "SEU_TOKEN_AQUI",
-	ApiUrl = "https://arcapay.org/api/v1/fivem",
+	ApiUrl = "https://arcapay.org/api/v1",
 	PollInterval = 10,
 	IdentifierType = "roblox_id", -- roblox_id | roblox_name
 	Debug = false,
